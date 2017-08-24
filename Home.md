@@ -39,4 +39,4 @@ We recomend you to follow the practices below:
 
 * Surround with a try catch all the code from inner classes; for instance, the code inside the method onClick() from the OnClickListener.
 * Do not use heavy layout or heavy logic on the WIC; the overlay is a fragily component, a crash or ANR from it can freeze the Android system and ruin the user experience.
-* The WIC action custom view should be only an icon; width and height preferably equals 30dp, as the other buttons from the WIC.
+* Use only an icon at the WIC action custom view; width and height preferably equals 30dp, as the other buttons from the WIC.
